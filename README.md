@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💸 SpendWise
 
-## Getting Started
+A personal finance tracker built with Next.js and TypeScript that helps users monitor expenses, categorize spending, and stay on top of their budget.
 
-First, run the development server:
+## 🚀 Live Demo
+[spendwise.vercel.app](#) <!-- replace with your actual Vercel URL if live -->
+
+## 📌 Features
+
+- Track daily expenses and income
+- Categorize transactions (food, transport, entertainment, etc.)
+- Visual spending summaries
+- Clean, responsive UI built with TypeScript and Next.js
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js 14 | React framework with App Router |
+| TypeScript | Type-safe development |
+| Tailwind CSS | Styling |
+| Vercel | Deployment |
+
+## 📁 Project Structure
+## ⚙️ Getting Started
 
 ```bash
+# Clone the repo
+git clone https://github.com/Rithwikchander/spendwise.git
+cd spendwise
+
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🚀 Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Deployed on Vercel. Every push to `main` triggers an automatic deployment via Vercel's CI/CD pipeline.
 
-## Learn More
+## 🔮 Future Improvements
 
-To learn more about Next.js, take a look at the following resources:
+- Add AWS RDS backend for persistent data storage
+- Implement user authentication with AWS Cognito
+- Export spending reports as PDF
+- Add monthly budget goals and alerts via AWS SNS
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 👤 Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Rithwik Chander** — [GitHub](https://github.com/Rithwikchander) | [LinkedIn](#)
